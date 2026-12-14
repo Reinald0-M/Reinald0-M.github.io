@@ -5,11 +5,10 @@ permalink: /research-interests/
 description: Here is a list of some of my research interests and projects I have worked on!
 nav: true
 nav_order: 3
-display_categories: [Biomedical Devices, Machine Learning]
+display_categories: [Biomedical Devices] # add "Machine Learning" back once a project uses that category
 horizontal: false
 ---
 
-dfddg
 <!-- pages/projects.md -->
 <div class="projects">
 {% if site.enable_project_categories and page.display_categories %}
@@ -40,7 +39,6 @@ dfddg
 
 {% else %}
 
-dgdgdg
 
 
 <!-- Display projects without categories -->
